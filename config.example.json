@@ -1,0 +1,13 @@
+{
+  "listen_host": "0.0.0.0",
+  "listen_port": 9000,
+  "upstream_url": "https://<upstream-host>:8802/mcp",
+  "upstream_cert_sha256": "<SHA256 fingerprint of upstream cert>",
+  "blocked_tools": [
+    "cs_contain_host",
+    "cs_lift_containment",
+    "remedy_create_incident",
+    "remedy_create_change",
+    "cmdb_create_asset"
+  ]
+}
